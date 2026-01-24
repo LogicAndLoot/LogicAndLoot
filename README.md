@@ -1,6 +1,6 @@
 # About Me 👋
 
-**LogicAndLoot/LogicAndLoot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**KRJ82/KRJ82** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 ## 🔭 I’m currently working on ...
 I am currently working on writing a few card games.
