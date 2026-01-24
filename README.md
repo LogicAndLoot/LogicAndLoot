@@ -21,7 +21,6 @@ Learning Godot!
 - The value of memorizing syntax versus learning concepts agnostically
 
 ## 📫 How to reach me: ...
-- YouTube: https://www.youtube.com/@LogicAndLoot.
 - More to come!
 
 ## ⚡ Fun fact: ...
